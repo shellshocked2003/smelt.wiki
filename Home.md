@@ -1,5 +1,5 @@
 # `smelt`
-# **_Stochastic, Modular, and Extensible Library for Time histories_**
+# <u>S</u>tochastic, <u>M</u>odular, and <u>E</u>xtensible <u>L</u>ibrary for <u>T</u>ime histories
 
 `smelt` is a modular and extensible C++ library for stochastically
 generating time histories for various natural hazard scenarios. The
